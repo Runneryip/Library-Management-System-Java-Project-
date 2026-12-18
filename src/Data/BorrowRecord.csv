@@ -1,0 +1,7 @@
+ID,bookName,bookIBSN,memberId,borrowDate,dueDate,returnDateTime,action
+1,Book A,9780000000002,1,2026-12-15,2026-12-29,null,Borrow
+2,Book A,9780000000002,1,null,null,2026-12-15T21:27:31.714169,Return
+3,2,2,1,2026-12-15,2026-12-29,null,Borrow
+4,10,10,1,2026-12-15,2026-12-29,null,Borrow
+5,123,123,1,2026-12-15,2026-12-29,null,Borrow
+Error,Book 123,123456789,1,null,null,2026-12-18T20:50:10.058285300,Return

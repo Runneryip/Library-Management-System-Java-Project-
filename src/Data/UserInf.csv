@@ -1,0 +1,12 @@
+UserNo,Role, account, password, userName, gender
+1,Member,chantaiman,123456,Chan Tai Man,M
+2,Member,wongsiuming,123456,Wong Siu Ming,M
+3,Member,leechiman,123456,Lee Chi Man,M
+4,Member,cheungmeiling,123456,Cheung Mei Ling,F
+5,Member,lamkawei,123456,Lam Ka Wai,F
+6,Member,chanhokyin,123456,Chan Hok Yin,M
+7,Member,ngyukling,123456,Ng Yuk Ling,F
+8,Member,liukamwah,123456,Liu Kam Wah,M
+9,Member,kwokmanyee,123456,Kwok Man Yee,F
+10,Member,tsangchingman,123456,Tsang Ching Man,F
+11,Admin,admin,admin,Admin,X

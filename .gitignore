@@ -4,9 +4,4 @@ bin/
 out/
 target/
 
-# VS Code
-.vscode/
 
-# Private user data
-src/Data/UserInf.csv
-src/Data/BorrowRecord.csv
