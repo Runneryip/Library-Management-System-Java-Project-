@@ -1,0 +1,12 @@
+bookNo, bookName, bookIBSN, Status
+1,Book A,9780000000002,Available
+2,Book B,9780000000019,Available
+3,Book C,9780000000026,Available
+4,Book D,9780000000033,Available
+5,Book E,9780000000040,Available
+6,Book F,9780000000057,Available
+7,Book G,9780000000064,Available
+8,Book H,9780000000071,Available
+9,Book I,9780000000088,Available
+10,Book J,9780000000095,Available
+11,Book 123,123456789,Available
