@@ -145,16 +145,16 @@
     1. LoginMenu.java **[X]**
     1. SearchMenu.java **[X]**
 1. Data management
-    1.UserDataManager.java **[X]**
-    2.BookDataManager.java **[X]**
-    3.BorrowRecordManager.java **[X]**
+    1. UserDataManager.java **[X]**
+    1. BookDataManager.java **[X]**
+    1. BorrowRecordManager.java **[X]**
 1. Services
-    1.CSVUtils.java **[X]**
-    1.Login.java **[X]**
+    1. CSVUtils.java **[X]**
+    1. Login.java **[X]**
 1. models
-    1.User.java **[X]**
-    1.Book.java **[X]**
-    1.BookRecord.java **[X]**
+    1. User.java **[X]**
+    1. Book.java **[X]**
+    1. BookRecord.java **[X]**
 1. DataManager
     1. UserDataManager.csv **[X]**
     1. BookDataManager.csv **[X]**
