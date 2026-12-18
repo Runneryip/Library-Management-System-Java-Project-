@@ -140,20 +140,23 @@
 
 #Code Arrangement
 1. UI file 
-    1. memberMenu.java
-    1. adminMenu.java
+    1. memberMenu.java **[X]**
+    1. adminMenu.java **[X]**
+    1. LoginMenu.java **[X]**
+    1. SearchMenu.java **[X]**
 1. Data management
-    1.UserDataManager.java ***[X]***
-    2.BookDataManager.java ***[X]***
-    3.BorrowRecordManager.java
+    1.UserDataManager.java **[X]**
+    2.BookDataManager.java **[X]**
+    3.BorrowRecordManager.java **[X]**
 1. Services
-    1.getRowNo.java
+    1.CSVUtils.java **[X]**
+    1.Login.java **[X]**
 1. models
-    1.User.java
-    1.Book.java
-    1.BookRecord.java
-1. Data
-    1. UserInf.csv
-    1. BookInf.csv
-    1. BorrowRecord.csv
+    1.User.java **[X]**
+    1.Book.java **[X]**
+    1.BookRecord.java **[X]**
+1. DataManager
+    1. UserDataManager.csv **[X]**
+    1. BookDataManager.csv **[X]**
+    1. BorrowRecordManager.csv **[X]**
     
