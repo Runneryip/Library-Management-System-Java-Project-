@@ -29,8 +29,13 @@ public class MemberMenu {
 		while(true){
 
 			try{
+				System.out.println ("");
 				System.out.println ("====================================================");
-				System.out.println ("=========" + "Member: " + currentUser.getUserName() + "===========");
+				System.out.println ("");
+				System.out.println ("                    Memeber Menu                    ");
+				System.out.println ("");
+				System.out.println ("====================================================");
+				System.out.println ("Member: " + currentUser.getUserName());
 				System.out.println("1. Borrow book");
 				System.out.println("2. Return book");
 				System.out.println("3. Exit");
@@ -60,7 +65,7 @@ public class MemberMenu {
 							System.out.println ("Error, this book is borrowed. Please contact our library staff for borrowing.");
 						}	
 					}else{
-						System.out.println("Error, the book is not existed.");
+						System.out.println("Error, the book does not exist.");
 					}
 					
 					// To insert a borrow record made by this user into Borrow record csv if BookInf successfully updated.
@@ -82,16 +87,14 @@ public class MemberMenu {
 						brm.toInsertRecord(record);
  
 						System.out.println ("====================================================");
-						System.out.println ("Borrow Receive");
-						System.out.println("Borrower: " + currentUser.getUserName());
+						System.out.println ("Borrow Receipt");
+						System.out.println ("Borrower: " + currentUser.getUserName());
 						System.out.println ("====================================================");
 						System.out.println ("Book Name: " + bookName);
-						System.out.println ("Book IBSN: " + bookISBN); 
+						System.out.println ("Book ISBN: " + bookISBN); 
 						System.out.println ("Borrow Date: " + borrowDate);
 						System.out.println ("Due Date: " + dueDate); 
 
-					}else{
-						System.out.println ("This book was not available.");
 					}
 					
 
@@ -100,7 +103,7 @@ public class MemberMenu {
 
 					System.out.print("Please enter book name: ");
 					bookName = sc.nextLine(); 
-					System.out.print("Please enter book IBSN: "); 
+					System.out.print("Please enter book ISBN: "); 
 					bookISBN = sc.nextLine();
 
 					// Change Book status in BookInf.csv
@@ -117,7 +120,7 @@ public class MemberMenu {
 						}
 					}else{
 						
-						System.out.println("Error, the book is not existed.");
+						System.out.println("Error, the book does not exist.");
 					}
 
 					// To add a record to BorrowedRecord.csv
@@ -138,11 +141,11 @@ public class MemberMenu {
 						bdm.toInsertRecord(record);
  
 						System.out.println ("====================================================");
-						System.out.println ("return Receive");
+						System.out.println ("Return Receipt");
 						System.out.println("Borrower: " + currentUser.getUserName());
 						System.out.println ("====================================================");
 						System.out.println ("Book Name: " + bookName);
-						System.out.println ("Book IBSN: " + bookISBN); 
+						System.out.println ("Book ISBN: " + bookISBN); 
 						System.out.println ("Borrow Date: " + borrowDate);
 						System.out.println ("Return Date: " + returnDateTime);
 					}

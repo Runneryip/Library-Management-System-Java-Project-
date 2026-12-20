@@ -23,10 +23,12 @@ public class AdminMenu {
 			try{
 				System.out.println("");
 				System.out.println("====================================================");
-				System.out.println("                       ADMIN MENU                   ");
+				System.out.println("");
+				System.out.println("                    Admin Menu                      ");
+				System.out.println("");
 				System.out.println("====================================================");
 				System.out.println(""); 
-				System.out.println("              *** Welcome Administrator ***         "); 
+				System.out.println("           *** Welcome Administrator ***            "); 
 				System.out.println("");
 				System.out.println("===================================================="); 
 				System.out.println("1. Add Book");
@@ -37,7 +39,6 @@ public class AdminMenu {
 				System.out.println("6. Exit");
 				System.out.print ("Please enter your choice: ");
 				option = sc.nextLine();
-				System.out.println("");
 				
 				// Add book
 				if (option.equals("1")){
@@ -46,17 +47,17 @@ public class AdminMenu {
 					System.out.print ("Please enter book ISBN: ");
 					bookISBN = sc.nextLine();
 					if (CSVUtils.isExist(bookPath, bookISBN)){
-						System.out.println("Error, this book is existed.");
+						System.out.println("Error, this book exist.");
 					}else {
 						bookId = CSVUtils.getNewNo(bookPath); 
 						Book book = new Book (bookId,bookName,bookISBN,"Available");
 						BookDataManager bdm = new BookDataManager(); 
 						bdm.toInserRow(book);
-						System.out.println ("Successfully Added!"); 
+						System.out.println ("Successfully inserted!"); 
 					}
 				// Remove a book
 				}else if(option.equals("2")){
-					System.out.print ("Please enter book name or IBSN: ");
+					System.out.print ("Please enter book name or ISBN: ");
 					bookInf = sc.nextLine();
 					if (CSVUtils.isExist(bookPath, bookInf)){
 						
@@ -64,16 +65,13 @@ public class AdminMenu {
 						System.out.println (targetBook.toString());
 						System.out.print ("The details of row to be deleted listed, enter " + "\"" + "y" + "\"" + " to confirm to delete, and enter " + "\"" + "n" + "\"" + " to exit. Please enter your choice: ");
 						option = sc.nextLine();
-						System.out.println("");
 						if (option.equals ("y")){
 							BookDataManager bdm = new BookDataManager();
 							bdm.toDeleteRow(targetBook);
 							System.out.println("Successfully deleted!");
-							System.out.println("");
 						}
 					}else {
-						System.out.println ("Error, " + bookInf + "is not existed.");
-						System.out.println ("");
+						System.out.println ("Error, " + bookInf + " does not exist.");
 					}
 				// To search book using user input value by Search.toSearchBook().
 				}else if (option.equals("3")) {
@@ -91,12 +89,11 @@ public class AdminMenu {
 					Book targetBook = Search.toSearchBook(bookInf);
 
 					if (targetBook == null){
-						System.out.println("Error, " + bookInf + " is not existed.");
+						System.out.println("Error, " + bookInf + " does not exist.");
 					}else{
 						System.out.println (targetBook.toString());
 						System.out.print ("The status of book to be changed listed, enter " + "\"" + "y" +"\"" + " to confirm to change, and enter " + "\"" + "n" + "\"" + " to exit. Please enter your choice: ");
 						option = sc.nextLine();
-						System.out.println("");
 						BookDataManager bdm = new BookDataManager();
 						bdm.toUpdateBookStatus(bookInf);
 						System.out.println("Successfully updated.");
@@ -110,6 +107,8 @@ public class AdminMenu {
 					String firstRow = bookList.get(0).toCSV();
 					
 					String [] data = firstRow.split(",");
+					
+					System.out.println("");
 
 					System.out.printf ("%-10s %-25s %-18s %-12s%n", data[0], data[1], data[2], data[3]);
 

@@ -11,9 +11,11 @@ public class LoginUI {
             User currentUser;
 
             while (true){
+                System.out.println ("");
                 System.out.println ("====================================================");
                 System.out.println ("=====================Login Page=====================");
-                System.out.println ("");
+                System.out.println ("====================================================");
+		        System.out.println ("");
                 System.out.println ("Sample Account: admin (Admin)");
                 System.out.println ("                chantaiman (Member 1)");
                 System.out.println ("Sample password: admin (Admin)");
@@ -32,14 +34,16 @@ public class LoginUI {
                     if (currentUser.getRole().equals ("Admin")){
                         AdminMenu.showAdminMenu(sc,currentUser);
                         return;
-                    }else if(currentUser.getRole().equals("Member")){
+                    }else {
                         MemberMenu.showMemberMenu(sc,currentUser);;
                         return;
-                }else{
-                    System.out.println("Wrong account or password!");
-                }
-
                     }
-            }
-	}
+                    
+                }else {
+                    System.out.println("Wrong account or password!");
+                    return;
+                }
+            }       
+        }                      
+	
 }
