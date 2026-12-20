@@ -4,6 +4,9 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 
 public class CSVUtils {
+	
+	// To generate a String type number by adding 1 on the number obtained from 
+	// the first column (ID/No) of a CSV file
     public static String getNewNo (String path){
 		
 		String number;
@@ -38,7 +41,8 @@ public class CSVUtils {
 		return "Error";
 
 	}
-
+	
+	// To check whether the entered data (Book name or Book ISBN) exist in a csv file
     public static boolean isExist (String path, String inputValue){
 		String row;
 		try{

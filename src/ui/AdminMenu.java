@@ -114,8 +114,6 @@ public class AdminMenu {
 
 					System.out.println("-----------------------------------------------------------------------");
 					
-					
-
 					for (int i = 1; i < bookList.size(); i++){
 
 						String line = bookList.get(i).toCSV();

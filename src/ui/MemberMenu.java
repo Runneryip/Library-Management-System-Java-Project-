@@ -45,10 +45,6 @@ public class MemberMenu {
 
 				if (option.equals("1")){
 					
-					// How to locate the row and change the status?
-					// 1. Use the bookInf to locate the row
-					// 1. get the data out, and use the data in what i get and change to borrow
-
 					System.out.print ("Please enter book name: ");
 					bookName = sc.nextLine();
 					System.out.print ("Please enter book ISBN: ");

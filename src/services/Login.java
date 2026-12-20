@@ -4,7 +4,7 @@ import models.User;
 import datamanager.UserList;
 
 public class Login {
-	// To conduct a verification and return a object after successful verification
+	// To conduct a login verification and return a object after successful verification
 	public static User loginVerification(String account, String password){
 	
 		UserList ul = new UserList();

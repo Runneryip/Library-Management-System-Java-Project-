@@ -29,13 +29,13 @@ public class LoginUI {
                 password = sc.nextLine();
 
                 currentUser = Login.loginVerification(account, password);
-
+				// To check whether the role is 
                 if (currentUser != null){
                     if (currentUser.getRole().equals ("Admin")){
                         AdminMenu.showAdminMenu(sc,currentUser);
                         return;
                     }else {
-                        MemberMenu.showMemberMenu(sc,currentUser);;
+                        MemberMenu.showMemberMenu(sc,currentUser);
                         return;
                     }
                     

@@ -9,6 +9,7 @@ public class UserList{
 	ArrayList <User> userList = new ArrayList <User> (); 
 	String userPath = "src/Data/UserInf.csv"; 
 
+	// Constructor used to initialize the userList
 	public UserList (){
 		
 		try {
@@ -34,7 +35,8 @@ public class UserList{
 		
 
 	}
-
+	
+	// Return whole ArrayList for login
 	public ArrayList<User> getUserList(){
 
 		return userList;

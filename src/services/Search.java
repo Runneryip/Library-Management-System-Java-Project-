@@ -5,6 +5,7 @@ import datamanager.BookDataManager;
 
 public class Search {
 
+	// To search a book using entered data (Book name or ISBN)
 	public static Book toSearchBook(String bookInf){
 	
 		BookDataManager bdm = new BookDataManager(); 

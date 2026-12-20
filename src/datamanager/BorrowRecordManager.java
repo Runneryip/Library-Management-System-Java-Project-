@@ -8,7 +8,7 @@ public class BorrowRecordManager{
 	String borrowRecordPath = "src/Data/BorrowRecord.csv";
 	ArrayList <BorrowRecord> borrowRecords = new ArrayList<BorrowRecord>();
 
-	
+	// Constructor used to initialize borrowRecords ArrayList
 	public BorrowRecordManager(){
 		String line;
 		try{
@@ -27,7 +27,7 @@ public class BorrowRecordManager{
 
 	} 
 
-	// To insert a row depending on the mode
+	// To insert a row to BorrowRecord.csv
 	public boolean toInsertRecord (BorrowRecord inputRecord){
 		
 		borrowRecords.add(inputRecord);
